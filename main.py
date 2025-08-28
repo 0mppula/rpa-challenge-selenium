@@ -1,9 +1,10 @@
-import pandas as pd
+from data_loader import load_data
 
 
 def main():
-    df = pd.read_excel("data.xlsx")
-    print(df.head())
+    # Ensure file is in repo root
+    data = load_data("data.xlsx")
 
 
-main()
+if __name__ == "__main__":
+    main()
